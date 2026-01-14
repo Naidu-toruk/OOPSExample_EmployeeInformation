@@ -36,10 +36,10 @@ namespace OOPSExample_EmployeeInformation
             Console.WriteLine(chanduobj.esal);
             Console.WriteLine("==============I am printing chandu Data ended=========");
             Employee lathaobj = new Employee();//this is one latha object
-            lathaobj.getempinfo();//how to call the instance method of class is(objectname.methodname)
+            lathaobj.getempinfo();//how to call/access the instance method of class is(objectname.methodname)
             lathaobj.dispalyempinfo();
             Console.WriteLine("==============I am printing chandu Data start=========");
-            Console.WriteLine(lathaobj.eno);
+            Console.WriteLine(lathaobj.eno);//how to call/access the instance variable of class is (objectname.variablename)
             Console.WriteLine(lathaobj.ename);
             Console.WriteLine(lathaobj.esal);
             Console.WriteLine("==============I am printing chandu Data ended=========");
